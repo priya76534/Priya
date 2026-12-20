@@ -19,7 +19,7 @@ I am a final-year BCA student based in Bhilai, India, specializing in **network 
 - Implemented sliding-window rate trackers (`std::unordered_map`, `std::chrono`) to detect anomalous traffic patterns, identifying TCP SYN scans and ICMP floods within **3 seconds**.
 - Integrated a **MySQL** backend to persist forensic incident metadata for structured post-attack triage and alert auditing.
 
-#### 2. [Automated SOC Log Analyzer & Threat Intelligence Dashboard]
+#### 2. [Automated SOC Log Analyzer & Threat Intelligence Dashboard](github.com/priya76534/SOC-log-Analyzer)
 *`Python` • `Regex` • `AbuseIPDB API` • `Streamlit` • `REST APIs`*
 - Built an automated log parsing engine using Python and Regular Expressions to detect SSH brute-force attempts and malicious HTTP payloads across **10,000+ log entries**.
 - Automated external IP enrichment by querying the **AbuseIPDB REST API** for real-time threat reputation scores.
