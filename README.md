@@ -13,7 +13,7 @@ I am a final-year BCA student based in Bhilai, India, specializing in **network 
 
 ### 🛡️ Featured Security Projects
 
-#### 1. [Signature-Based Network Intrusion Detection System (NIDS)]
+#### 1. [Signature-Based Network Intrusion Detection System (NIDS)](github.com/priya76534/Signature-based-NIDS)
 *`C++17` • `Npcap` • `Winsock2` • `MySQL` • `Multithreading`*
 - Engineered a multithreaded Windows packet sniffer capable of capturing and dissecting raw Ethernet, IPv4, and TCP headers in promiscuous mode.
 - Implemented sliding-window rate trackers (`std::unordered_map`, `std::chrono`) to detect anomalous traffic patterns, identifying TCP SYN scans and ICMP floods within **3 seconds**.
